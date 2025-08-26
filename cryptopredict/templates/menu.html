@@ -1,0 +1,22 @@
+{% load static %}
+<div class="navbars">
+    <nav>
+        <h3>{{ user.user_profile }}</h3>
+        <ul style="font-weight:bold; color:black;">
+            {% if not user.is_authenticated %}
+            <li><a href="{% url 'index' %}">Home</a></li>
+            <li><a href="{% url 'account' %}">Account</a></li>
+            {% else %}
+            <li><a href="{% url 'homes' %}">Home</a></li>
+            <li><a href="{% url 'newz' %}"> News</a></li>
+           <li><a href="{% url 'portfolio' %}"> portfolio</a></li>
+           <li><a href="{% url 'predicts' %}">predict</a></li>
+           <li><a href="{% url 'charts' %}"> Charts</a></li>
+            <li><a href="{% url 'signout' %}"> logout</a></li>
+
+            {% endif %}
+
+        </ul>
+    </nav>
+   <!-- <img src="{% static 'images/menu.png' %}" class="menu-icon" onclick="menutoggle()"> -->
+</div>

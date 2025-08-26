@@ -1,0 +1,181 @@
+.header{
+    background: radial-gradient(#fff,#ffd6d6);
+}
+.containers{
+    max-width: 1300px;
+    margin: auto;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.navbars
+{
+    display: flex;
+    align-items: center;
+    padding: 40px;
+}
+
+nav{
+    flex: 1;
+    text-align: right;
+}
+nav ul{
+    display: inline-block;
+    list-style-type: none;
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+a{
+    text-decoration: none;
+    color: #555;
+    font-size: 18px; 
+}
+.imagg{
+    height:800px;
+    width:1200px;
+}
+/* account page */
+.bt {
+    display: inline-block;
+    color: white;
+    padding: 8px 30px;
+    margin: 30px 0;
+    border-radius: 30px;
+    background-color: #007bff; /* Add a background color */
+    border: none; /* Remove default border */
+    text-align: center; /* Center align text */
+    text-decoration: none; /* Remove underline from links */
+    cursor: pointer; /* Change cursor to pointer on hover */
+    transition: background 0.5s, transform 0.3s; /* Smooth transition for background and transform */
+}
+
+.bt:hover {
+    background-color: #0056b3; /* Darker background color on hover */
+    transform: scale(1.05); /* Slightly enlarge button on hover */
+}
+.account-page {
+    padding-bottom:80px;
+    padding-top:100px;
+    background: radial-gradient(#fff,#ffd6d6);
+}
+.form-container{
+    background: hsl(0, 26%, 93%);
+    width:300px;
+    height:450px;
+    position: relative;
+    text-align:center;
+    padding:10px 0;
+    margin:auto;
+    box-shadow:0 0 20px 0px rgba(0,0,0,0.1);
+    overflow: hidden;
+
+}
+.form-container span{
+    font-weight: bold;
+    padding: 0 10px;
+    color:#555;
+    cursor:pointer;
+    width:100px;
+    display:inline-block;
+}
+.form-bt{
+    display: inline-block;
+}
+.form-container form{
+    max-width:300px;
+    padding: 0 20px;
+    position: absolute;
+    top: 130px;
+    transition: transform 1s;
+}
+form input{
+    width: 100%;
+    height: 30px;
+    margin: 10px 0;
+    padding: 0 10px;
+    border: 1px solid #ccc;
+}
+form .bt{
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    margin: 10px 0;
+}
+form .bt:focus{
+    outline: none;
+}
+#LoginForm{
+    left: -300px;
+}
+#RegForm{
+    left: 0;
+}
+form a{
+    font-size: 12px;
+}
+#Indicator{
+    width:100px;
+    border: none;
+    background: #0056b3;
+    height: 3px;
+    margin-top: 8px;
+    transform: translatex(100px);
+    transition: transform 1s;
+}
+/* Styling for the input-group to ensure consistent alignment */
+.input-group {
+    position: relative;
+    width: 100%;
+}
+/* card hover */
+.card-text {
+    max-height: 6em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.card-hover-effect {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-hover-effect:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+#togglePasswordLogin,
+#togglePasswordRegister {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+/* Ensure the parent container is positioned relative */
+.form-container input[type="password"] {
+    width: 100%; /* Ensure the password field matches the full width */
+    font-size: 14px; /* Match font size for all input fields */
+}
+#h1heading{
+    /*text-transform: uppercase;  Makes text uppercase */
+    font-family: 'Poppins', sans-serif; /* Attractive modern font */
+    font-size: 3rem; /* Large font size */
+    font-weight: 700; /* Bold font */
+    color: rgb(20, 114, 116); /* Bright and vibrant color */
+    letter-spacing: 2px; /* Adds spacing between letters */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6); /* Subtle shadow effect */
+
+}
+#pcontainer{
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0px 0px 20px rgba(0,0,0,0.2);
+}
+#pbutton{
+    border:none;
+    padding-bottom:30px;
+    color:rgb(192, 234, 201);
+    border-radius:5px;
+    margin-top: 20px;
+}
